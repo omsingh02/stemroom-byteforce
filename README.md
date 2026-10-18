@@ -27,7 +27,7 @@ Stemroom is a small web app for musicians. You keep a portfolio of songs, start 
   <em>Interactive Walkthrough &bull; Click to open 1080p video (<a href="docs/stemroom_workflow_demo.mp4">MP4</a> &bull; <a href="docs/stemroom_workflow_demo.webm">WebM</a>)</em>
 </p>
 
-This is the Review 1 build of the Java web project for problem statement 22, the Online Music Collaboration Platform.
+This is the Review 1 build of a Java web project: an online music collaboration platform.
 
 ## What you need
 
@@ -176,7 +176,7 @@ A request reaches a servlet. Pages under `/dashboard`, `/projects`, `/portfolio`
 
 ## Other docs
 
-- `docs/REVIEW-1.md` has the solution design, database design, rubric mapping and slide outline.
+- `docs/REVIEW-1.md` has the solution design, database design and slide outline.
 - `docs/DESIGN.md` is the design system and the reasons behind it.
 - `docs/TEST-CHECKLIST.md` lists the manual checks.
 - `docs/brand/` holds the logo, banner and social preview images.

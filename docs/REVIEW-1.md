@@ -58,7 +58,7 @@ Servlet -> JSP (WEB-INF/views) -> HTML and CSS
 
 Each layer is a package. `model` holds plain objects. `dao` holds the SQL. `servlet` handles HTTP. `filter` handles access. `util` holds helpers. `webapp` holds the JSP pages and the CSS.
 
-No framework sits on top of this. The rubric asks for servlets and JDBC, and a framework would hide exactly the parts being marked.
+No framework sits on top of this. The project is built on plain servlets and JDBC, and a framework would hide exactly the parts a course project is meant to show.
 
 ## 5. Database design
 
@@ -144,18 +144,16 @@ The seed data in `schema.sql` builds password hashes with MySQL's `SHA2` functio
 - The pages are JSP under `WEB-INF`, so a browser cannot open them directly. They use JSTL tags and no scriptlets. All user text is printed with `c:out`, which escapes it.
 - `web.xml` maps the error codes to one error page.
 
-## 9. Rubric mapping
+## 9. Where things are
 
-The Review 1 guidelines have two rubrics: Rubric A for GUI-based projects and Rubric B for web-based projects. This project is web-based and follows Rubric B. The guidelines do not yet publish the Rubric B criteria, so this section maps the repo to the areas the brief names and does not assign marks.
-
-| Area | Evidence in the repo |
+| What | Where in the repo |
 | --- | --- |
-| Problem understanding and solution design | This document, sections 1 to 5, and the README |
+| Problem and solution design | This document, sections 1 to 5, and the README |
 | Core Java concepts | Section 6, the `model` and `dao` packages |
-| Database integration (JDBC) | `database/schema.sql`, the `dao` package, sections 5 and 7 |
-| Servlets and web integration | The `servlet` and `filter` packages, `web.xml`, section 8 |
+| Database and JDBC | `database/schema.sql`, the `dao` package, sections 5 and 7 |
+| Servlets, filters and web configuration | The `servlet` and `filter` packages, `web.xml`, section 8 |
 
-The guidelines also ask for well-commented, modular code with a README. The code has comments on each class and on the parts that are not obvious. The README covers setup, requirements and running the project.
+The code has comments on each class and on the parts that are not obvious. The README covers setup, requirements and running the project.
 
 ## 10. Known limits
 

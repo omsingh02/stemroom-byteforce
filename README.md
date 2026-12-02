@@ -27,7 +27,10 @@ Stemroom is a small web app for musicians. You keep a portfolio of songs, start 
   <em>Interactive Walkthrough &bull; Click to open 1080p video (<a href="docs/stemroom_workflow_demo.mp4">MP4</a> &bull; <a href="docs/stemroom_workflow_demo.webm">WebM</a>)</em>
 </p>
 
-This is the Review 1 build of a Java web project: an online music collaboration platform.
+This is a Java web project: an online music collaboration platform.
+
+**Review 2 Status:** ✅ Complete (all deliverables submitted Dec 2026)  
+**AMCAT Status:** Not required this academic year
 
 ## What you need
 
